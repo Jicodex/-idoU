@@ -1,0 +1,278 @@
+/* Extra small devices (300px – 575.98px) */
+@media (min-width: 300px) and (max-width: 575.98px) {
+   #feature_section {
+	padding-bottom: 100px;
+}
+#how_to_work_section {
+	padding: 100px 0;
+}
+.how_to_work_card_one {
+	margin-bottom: 20px;
+}
+.how_to_card_two {
+	height: 400px;
+	width: 300px;
+	padding: 245px 20px 0 20px;
+}
+.all_in_one_h {
+	height: 520px;
+}
+.all_in_one_img {
+	height: 520px;
+	width: 100%;
+	opacity: .2;
+}
+.feature_list_main {
+	position: relative;
+	z-index: 999;
+	padding-right: 0px !important;
+}
+#what_changes_section {
+	height: auto;
+	padding: 40px 0;
+}
+.what_changes {
+	height: auto;
+	padding: 40px 6px;
+}
+.work_step_card {
+	margin-bottom: 20px;
+}
+.review_card {
+	padding: 40px 20px;
+}
+.qoute_right_img {
+	bottom: -17px;
+	right: 20px;
+	width: 30px;
+}
+.qoute_left_img {
+	top: -17px;
+	left: 20px;
+	width: 30px;
+}
+.review_slider_main .slick-dots li {
+	width: 20px;
+	height: 10px;
+}
+.review_slider_main .slick-dots li.slick-active {
+	width: 20px;
+	height: 10px;
+}
+.review_slider_main .slick-dots {
+	position: absolute;
+	display: flex;
+	list-style-type: none;
+	top: unset;
+	right: unset;
+	margin-bottom: 0px;
+	left: 50%;
+	transform: translateX(-50%);
+}
+.footer_menu {
+	margin-top: 10px;
+}
+.footer_section {
+	padding-top: 60px;
+	padding-bottom: 60px;
+}
+.banner_overlay {
+	background-color: #fafbf7bf;
+}
+#feature_section {
+	padding-bottom: 80px;
+	padding-top: 70px;
+}
+.how_to_work_d_flex {
+	flex-wrap: wrap;
+	justify-content: center;
+}
+.banner_content h1 {
+	font-size: 40px;
+	line-height: 42px;
+}
+.banner_content p.bio {
+	font-size: 16px;
+	line-height: 25.25px;
+}
+.p1828 {
+	padding: 10px 20px;
+}
+.my_btn  i{
+    margin-left: 5px;
+}
+.banner_sugan {
+	gap: 14px;
+	margin-top: 16px;
+	flex-wrap: wrap;
+}
+p.sugan_tag {
+	margin-bottom: 0px;
+}
+.banner_big_img {
+	width: 100%;
+}
+#banner_area {
+	height: 680px;
+}
+.how_to_bg_img_for {
+	position: absolute;
+	top: 10px;
+	left: 0;
+	width: 100%;
+	height: auto;
+	object-fit: fill;
+}
+.feature_content h2 {
+	font-size: 32px;
+	line-height: 36px;
+}
+.feature_content p {
+	font-size: 16px;
+	line-height: 25px;
+}
+h2.section_title {
+	font-size: 32px;
+	line-height: 36px;
+}
+p.section_subline {
+	font-size: 16px;
+	line-height: 25.25px;
+	margin-bottom: 50px;
+}
+.feature_top_img {
+	height: 90%;
+	object-fit: cover;
+}
+}
+
+/* Small devices (576px – 767.98px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  #feature_section {
+	padding-bottom: 100px;
+}
+#how_to_work_section {
+	padding: 100px 0;
+}
+.how_to_work_card_one {
+	margin-bottom: 20px;
+}
+.how_to_card_two {
+	height: 400px;
+	width: 47%;
+}
+.all_in_one_h {
+	height: 520px;
+}
+.all_in_one_img {
+	height: 520px;
+}
+#what_changes_section {
+	height: auto;
+	padding: 40px 0;
+}
+.what_changes {
+	height: auto;
+	padding: 55px;
+}
+.work_step_card {
+	margin-bottom: 20px;
+}
+.review_card {
+	padding: 40px 20px;
+}
+.qoute_right_img {
+	bottom: -17px;
+	right: 20px;
+	width: 30px;
+}
+.qoute_left_img {
+	top: -17px;
+	left: 20px;
+	width: 30px;
+}
+.footer_menu{
+    margin-top: 30px;
+}
+.footer_section {
+	padding-top: 60px;
+	padding-bottom: 60px;
+}
+.banner_overlay {
+	background-color: #fafbf7bf;
+}
+#feature_section {
+	padding-bottom: 80px;
+	padding-top: 70px;
+}
+.how_to_work_d_flex {
+	flex-wrap: wrap;
+	justify-content: center;
+}
+.feature_top_img {
+	height: 90%;
+	object-fit: cover;
+}
+}
+
+/* Medium devices (768px – 991.98px) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  #feature_section {
+	padding-bottom: 100px;
+}
+#how_to_work_section {
+	padding: 100px 0;
+}
+.how_to_work_card_one {
+	margin-bottom: 20px;
+}
+.how_to_card_two {
+	height: 400px;
+}
+.all_in_one_h {
+	height: 520px;
+}
+.all_in_one_img {
+	height: 520px;
+}
+#what_changes_section {
+	height: auto;
+	padding: 70px 0;
+}
+.work_step_card {
+	margin-bottom: 20px;
+}
+.footer_menu{
+    margin-top: 30px;
+}
+.footer_section {
+	padding-top: 60px;
+	padding-bottom: 60px;
+}
+.feature_top_img {
+	height: 90%;
+	object-fit: cover;
+}
+}
+
+/* Large devices (992px – 1199.98px) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  #feature_section {
+    padding-bottom: 80px;
+  }
+  .what_changes {
+    padding: 0 60px;
+  }
+}
+
+/* Extra large devices (1200px – 1399.98px) */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  .what_changes {
+    padding: 0 60px;
+  }
+}
+
+/* Ultra large / wide screens (1400px and up) */
+@media (min-width: 1400px) {
+  /* CSS here */
+}
