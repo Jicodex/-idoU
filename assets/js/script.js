@@ -16,6 +16,51 @@ $('.review_slider_main').slick({
     }
   ]
 });
+/**
+ * @param {string} selector - Jekono class ba id (e.g. '.my-card-slider')
+ * @param {number} breakpoint - Koto pixel er niche slider cholbe (default 576)
+ */
+function enableMobileSlider(selector, breakpoint = 576) {
+    var $slider = $(selector);
+
+    function initSlider() {
+        if ($(window).width() < breakpoint) {
+            if (!$slider.hasClass('slick-initialized')) {
+                $slider.slick({
+                    slidesToShow: 1,
+                    slidesToScroll: 1,
+                    infinite: false,
+                    variableWidth: true,
+                    autoplay: false,
+                    arrows: false,
+                    dots: true,
+                    swipeToSlide: true
+                });
+            }
+        } else {
+            if ($slider.hasClass('slick-initialized')) {
+                $slider.slick('unslick');
+            }
+        }
+    }
+
+    // Initial check
+    initSlider();
+
+    // Resize check
+    $(window).on('resize', function() {
+        initSlider();
+    });
+}
+
+// --- Ekhon eivabe call korun ---
+
+// Apnar ager selector
+enableMobileSlider('.how_to_work_d_flex'); 
+
+// Notun card slider er selector (ekhane class change kore din)
+enableMobileSlider('.work_mobile_step_slide');
+enableMobileSlider('.how_to_card_mobile_slide');
 
 document.addEventListener("DOMContentLoaded", function() {
     const hamburgerBtn = document.getElementById("hamburger-btn");

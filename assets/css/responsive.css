@@ -32,8 +32,12 @@
 	padding: 40px 0;
 }
 .what_changes {
-	height: auto;
 	padding: 40px 6px;
+	justify-content: center;
+	/* display: flex; */
+	width: 100%;
+	background-size: cover;
+	height: auto;
 }
 .work_step_card {
 	margin-bottom: 20px;
@@ -275,4 +279,73 @@ p.section_subline {
 /* Ultra large / wide screens (1400px and up) */
 @media (min-width: 1400px) {
   /* CSS here */
+}
+
+
+
+/* Sudu 576px er niche apply hobe */
+@media (max-width: 575px) {
+    .how_to_work_d_flex .slick-slide {
+        width: 300px; /* Apnar design onujayi width kom-beshi korte paren */
+        margin-right: 30px; /* Slide gulor majhe gap */
+    }
+    
+    .how_to_work_d_flex {
+        display: block; /* Slider active thakle block dorkar */
+    }
+    .how_to_card_mobile_slide  .slick-dots{
+      display: none !important;
+    }
+    .how_to_work_d_flex  .slick-dots{
+      display: none !important;
+    }
+    .work_step_card{
+      width: 300px; /* Apnar design onujayi width kom-beshi korte paren */
+        margin-right: 30px; /* Slide gulor majhe gap */
+        margin-left: 10px;
+    }
+    .how_to_work_card_one{
+      width: 300px;
+      margin: 0px 10px;
+      height: 200px;
+    }
+    .work_mobile_step_slide  .slick-dots {
+  position: absolute;
+  display: flex;
+  list-style-type: none;
+  bottom: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  justify-content: center;
+}
+.work_mobile_step_slide  .slick-dots li {
+  width: 20px;
+  height: 10px;
+  border-radius: 8px;
+  background-color: #dee1e0;
+  margin-right: 12px;
+}
+.work_mobile_step_slide  .slick-dots li button {
+  width: 20px;
+  height: 10px;
+  border-radius: 8px;
+  background-color: #dee1e000;
+  border: none;
+  color: transparent;
+  margin-right: 12px;
+}
+.work_mobile_step_slide  .slick-dots li.slick-active {
+  width: 20px;
+  height: 10px;
+  border-radius: 8px;
+  background-color: #618470;
+  border: none;
+  color: transparent;
+}
+.navbar {
+	margin-top: 10px;
+}
+.navbar .container {
+	height: 61px;
+}
 }
