@@ -118,6 +118,7 @@ p.sugan_tag {
 }
 #banner_area {
 	height: 680px;
+	background: #ffffff9e;
 }
 .how_to_bg_img_for {
 	position: absolute;
@@ -148,6 +149,16 @@ p.section_subline {
 	height: 90%;
 	object-fit: cover;
 }
+#start_for_free_footer {
+	background-color: #FBFBF9BA;
+}
+.contact_icon_card{
+	display: flex;
+	flex-wrap: wrap;
+}
+.contact_icon_card .icon_card_items {
+	width: 100%;
+}
 }
 
 /* Small devices (576px – 767.98px) */
@@ -164,6 +175,12 @@ p.section_subline {
 .how_to_card_two {
 	height: 400px;
 	width: 47%;
+}
+#banner_area {
+	background: #ffffff9e;
+}
+#start_for_free_footer {
+	background-color: #FBFBF9BA;
 }
 .all_in_one_h {
 	height: 520px;
@@ -217,6 +234,13 @@ p.section_subline {
 	height: 90%;
 	object-fit: cover;
 }
+.contact_icon_card{
+	display: flex;
+	flex-wrap: wrap;
+}
+.contact_icon_card .icon_card_items {
+	width: 100%;
+}
 }
 
 /* Medium devices (768px – 991.98px) */
@@ -257,6 +281,13 @@ p.section_subline {
 	height: 90%;
 	object-fit: cover;
 }
+.contact_icon_card{
+	display: flex;
+	flex-wrap: wrap;
+}
+.contact_icon_card .icon_card_items {
+	width: 100%;
+}
 }
 
 /* Large devices (992px – 1199.98px) */
@@ -282,6 +313,86 @@ p.section_subline {
 }
 
 
+@media (max-width: 991.99px) {
+    /* Navbar collapse positioning */
+    .navbar-collapse {
+        position: fixed;
+        top: 0;
+        left: -100%; /* Initially hidden on the left */
+        width: 280px;
+        height: 100vh;
+        background-color: #F7F7F7; /* Apnar theme onujayi change korte paren */
+        padding: 30px 20px 70px 20px;
+        transition: all 0.4s ease-in-out;
+        display: block !important; /* Overriding bootstrap default display */
+        z-index: 999;
+        box-shadow: 5px 0 15px rgba(0,0,0,0.1);
+    }
+
+    /* Show class for JS */
+    .navbar-collapse.show-menu {
+        left: 0;
+    }
+
+    /* Hamburger Icon Styling & Animation */
+    .hamburger-icon {
+        display: block;
+        width: 25px;
+        height: 3px;
+        background-color: #333;
+        position: relative;
+        transition: 0.3s;
+    }
+    .hamburger-icon::before, .hamburger-icon::after {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 3px;
+        background-color: #333;
+        transition: 0.3s;
+    }
+    .hamburger-icon::before { top: -8px; }
+    .hamburger-icon::after { top: 8px; }
+
+    /* Transform to Close (X) Icon */
+    .btn-active .hamburger-icon {
+        background-color: transparent;
+    }
+    .btn-active .hamburger-icon::before {
+        transform: rotate(45deg);
+        top: 0;
+    }
+    .btn-active .hamburger-icon::after {
+        transform: rotate(-45deg);
+        top: 0;
+    }
+    .nav_my_btn{
+        margin-top: 10px;
+    }
+    .navbar-nav {
+	margin: 0 auto 10px !important;
+}
+.navbar_sidemenu_logo{
+	display: block;
+	border-bottom: 1px solid #6184707e;
+	margin-bottom: 10px;
+}
+.navbar_sidemenu_logo img{
+	height: 50px;
+}
+.all_in_one_img_contact_page {
+	height: auto;
+	z-index: -9;
+	width: 100%;
+}
+.all_in_one_h_contact {
+	height: auto;
+	padding-bottom: 30px;
+}
+.all_in_one_h_contact form{
+	background-color: #ffffff9e;
+}
+}
 
 /* Sudu 576px er niche apply hobe */
 @media (max-width: 575px) {

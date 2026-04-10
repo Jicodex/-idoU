@@ -89,3 +89,32 @@ document.addEventListener("DOMContentLoaded", function() {
         }
     });
 });
+
+
+// ===== Animate 
+document.addEventListener("DOMContentLoaded", function () {
+    const animationOptions = {
+        threshold: 0.2 // Element-er 20% dekha gele animation shuru hobe
+    };
+
+    const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                // Animation class add kora
+                entry.target.classList.add('animate-active');
+                // Ekbar hoye gele observer bondho kore dewa
+                observer.unobserve(entry.target);
+            }
+        });
+    }, animationOptions);
+
+    // Sob animate-on-scroll class thaka element-ke select kora
+    const animatableElements = document.querySelectorAll(
+        '.left_to_right, .right_to_left, .zoom_in, .zoom_out, .bottom_to_top, .top_to_bottom'
+    );
+
+    animatableElements.forEach(el => {
+        el.classList.add('animate-on-scroll'); // Default transition add kora
+        observer.observe(el);
+    });
+});

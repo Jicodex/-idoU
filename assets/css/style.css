@@ -315,7 +315,9 @@ p.section_subline {
 	z-index: 999;
 	width: 300px !important;
 }
-
+.navbar_sidemenu_logo{
+  display: none;
+}
 
 .how_to_bg_img_for {
   position: absolute;
@@ -644,66 +646,7 @@ margin-top: 32px;
     z-index: 999;
 }
 
-@media (max-width: 991.98px) {
-    /* Navbar collapse positioning */
-    .navbar-collapse {
-        position: fixed;
-        top: 0;
-        left: -100%; /* Initially hidden on the left */
-        width: 280px;
-        height: 100vh;
-        background-color: #fff; /* Apnar theme onujayi change korte paren */
-        padding: 70px 20px;
-        transition: all 0.4s ease-in-out;
-        display: block !important; /* Overriding bootstrap default display */
-        z-index: 999;
-        box-shadow: 5px 0 15px rgba(0,0,0,0.1);
-    }
 
-    /* Show class for JS */
-    .navbar-collapse.show-menu {
-        left: 0;
-    }
-
-    /* Hamburger Icon Styling & Animation */
-    .hamburger-icon {
-        display: block;
-        width: 25px;
-        height: 3px;
-        background-color: #333;
-        position: relative;
-        transition: 0.3s;
-    }
-    .hamburger-icon::before, .hamburger-icon::after {
-        content: "";
-        position: absolute;
-        width: 100%;
-        height: 3px;
-        background-color: #333;
-        transition: 0.3s;
-    }
-    .hamburger-icon::before { top: -8px; }
-    .hamburger-icon::after { top: 8px; }
-
-    /* Transform to Close (X) Icon */
-    .btn-active .hamburger-icon {
-        background-color: transparent;
-    }
-    .btn-active .hamburger-icon::before {
-        transform: rotate(45deg);
-        top: 0;
-    }
-    .btn-active .hamburger-icon::after {
-        transform: rotate(-45deg);
-        top: 0;
-    }
-    .nav_my_btn{
-        margin-top: 10px;
-    }
-    .navbar-nav {
-	margin: 0 auto 10px !important;
-}
-}
 #review_to_footer{
     position: relative;
 }
@@ -715,4 +658,71 @@ margin-top: 32px;
 	z-index: -99;
 	object-fit: cover;
 	height: 100%;
+}
+/* ====== Contact Page  */
+.contact_icon_card .icon_card_items{
+  background: linear-gradient( 180deg, rgba(255, 255, 255, 0.8) 0%, rgba(255, 255, 255, 0.9) 100% );
+  border: 1px solid #dee1e0;
+  box-shadow: 0px 4px 12px -4px #709f7f3d;
+  padding: 20px 30px;
+  border-radius: 16px;
+}
+.contact_icon_card .contact_icon {
+	width: 45px;
+	height: 45px;
+	display: flex;
+	justify-content: center;
+	background-color: #618470;
+	border-radius: 8px;
+	margin-top: 5px;
+	margin-right: 10px;
+}
+.contact_icon_card .contact_icon i{
+  align-self: center;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+}
+.icon_card_items .icon_card h4{
+  font-family: Plus Jakarta Sans;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #2c3635;
+  margin-bottom: 0px;
+  text-align: start;
+}
+.icon_card_items .icon_card p{
+font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  color: #5a6562;
+  margin-bottom: 0px;
+}
+
+
+/* ===== Animate  */
+/* Animation Container - Style change hobe na */
+.animate-on-scroll {
+    opacity: 0;
+    transition: all 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    will-change: transform, opacity;
+}
+
+/* Animation Styles */
+.left_to_right { transform: translateX(-50px); }
+.right_to_left { transform: translateX(50px); }
+.top_to_bottom { transform: translateY(-50px); }
+.bottom_to_top { transform: translateY(50px); }
+.zoom_in { transform: scale(0.8); }
+.zoom_out { transform: scale(1.2); }
+
+/* Final Visible State (Jokhon scroll korbe) */
+.animate-active {
+    opacity: 1 !important;
+    transform: translate(0, 0) scale(1) !important;
 }
