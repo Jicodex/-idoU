@@ -159,6 +159,10 @@ p.section_subline {
 .contact_icon_card .icon_card_items {
 	width: 100%;
 }
+.text-dark-green h2{
+	font-size: 24px;
+    line-height: 36px;
+}
 }
 
 /* Small devices (576px – 767.98px) */
@@ -404,12 +408,74 @@ p.section_subline {
     .how_to_work_d_flex {
         display: block; /* Slider active thakle block dorkar */
     }
-    .how_to_card_mobile_slide  .slick-dots{
-      display: none !important;
-    }
-    .how_to_work_d_flex  .slick-dots{
-      display: none !important;
-    }
+    
+.how_to_card_mobile_slide .slick-dots {
+	position: absolute;
+	display: flex;
+	list-style-type: none;
+	bottom: -50px;
+	left: 50%;
+	transform: translateX(-50%);
+	justify-content: center;
+}
+.how_to_card_mobile_slide  .slick-dots li {
+  width: 20px;
+  height: 10px;
+  border-radius: 8px;
+  background-color: #dee1e0;
+  margin-right: 12px;
+}
+.how_to_card_mobile_slide  .slick-dots li button {
+  width: 20px;
+  height: 10px;
+  border-radius: 8px;
+  background-color: #dee1e000;
+  border: none;
+  color: transparent;
+  margin-right: 12px;
+}
+.how_to_card_mobile_slide  .slick-dots li.slick-active {
+  width: 20px;
+  height: 10px;
+  border-radius: 8px;
+  background-color: #618470;
+  border: none;
+  color: transparent;
+}
+   
+.how_to_work_d_flex .slick-dots {
+	position: absolute;
+	display: flex;
+	list-style-type: none;
+	bottom: -60px;
+	left: 50%;
+	transform: translateX(-50%);
+	justify-content: center;
+}
+.how_to_work_d_flex  .slick-dots li {
+  width: 20px;
+  height: 10px;
+  border-radius: 8px;
+  background-color: #dee1e0;
+  margin-right: 12px;
+}
+.how_to_work_d_flex  .slick-dots li button {
+  width: 20px;
+  height: 10px;
+  border-radius: 8px;
+  background-color: #dee1e000;
+  border: none;
+  color: transparent;
+  margin-right: 12px;
+}
+.how_to_work_d_flex  .slick-dots li.slick-active {
+  width: 20px;
+  height: 10px;
+  border-radius: 8px;
+  background-color: #618470;
+  border: none;
+  color: transparent;
+}
     .work_step_card{
       width: 300px; /* Apnar design onujayi width kom-beshi korte paren */
         margin-right: 30px; /* Slide gulor majhe gap */

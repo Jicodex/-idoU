@@ -703,6 +703,66 @@ font-family: "Inter", sans-serif;
   color: #5a6562;
   margin-bottom: 0px;
 }
+/* ========= Policy Page  */
+#policy_section{
+  background-image: url('../img/extra/review_to_footer.png');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100%;
+}
+.text-dark-green h2{
+  font-family: Plus Jakarta Sans;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 48px;
+  letter-spacing: 0px;
+  color: #2c3635;
+  margin-bottom: 20px;
+}
+.text-dark-green p{
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  color: #5a6562;
+  margin-bottom: 0px;
+}
+.text-dark-green a{
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  color: #428271;
+  margin-bottom: 0px;
+}
+.nav-pills .nav-link {
+    font-family: Plus Jakarta Sans;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #2c3635;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    padding: 12px 20px;
+    transition: all 0.3s ease;
+    text-transform: capitalize;
+}
+.nav-pills .nav-link:hover {
+  color: #428271;
+  background-color: #5e5e5e5d;
+}
+.nav-pills .nav-link.active {
+  color: #428271;
+  background-color: #5e5e5e5d;
+  box-shadow: 0 4px 15px rgba(79, 119, 45, 0.4);
+}
+
 
 
 /* ===== Animate  */
